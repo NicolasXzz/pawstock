@@ -9,3 +9,4 @@ __pycache__
 *.docx
 pengumpulan
 migrate_sqlite.py
+Pawstock-MySQL.sql
